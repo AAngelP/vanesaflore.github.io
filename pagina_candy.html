@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil de Vanesa Flores Paredes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(180deg, #1e1b2e 0%, #312e81 100%);
+            color: #ffffff;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 30px;
+        }
+
+        /* Panel izquierdo */
+        .perfil {
+            flex: 1 1 280px;
+            max-width: 320px;
+            background: #1e1b2e;
+            padding: 25px;
+            text-align: center;
+            border-right: 4px solid #8b5cf6;
+        }
+
+        .perfil img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 4px solid #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .perfil h2 {
+            margin: 10px 0;
+            font-size: 1.6em;
+            color: #8b5cf6;
+        }
+
+        .botones a {
+            display: inline-block;
+            background: #8b5cf6;
+            color: white;
+            padding: 10px 16px;
+            border-radius: 10px;
+            text-decoration: none;
+            margin: 6px;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        .botones a:hover {
+            background: #7c3aed;
+            transform: scale(1.05);
+        }
+
+        /* Panel derecho */
+        .info {
+            flex: 3;
+            padding: 35px;
+            background: #f5f3ff;
+            color: #1e1b2e;
+            border-radius: 12px;
+            margin-left: 20px;
+        }
+
+        .info h3 {
+            color: #312e81;
+            font-size: 1.5em;
+            margin-bottom: 8px;
+        }
+
+        .info p {
+            margin: 6px 0;
+        }
+
+        /* Hobbies */
+        .hobbies {
+            padding: 50px 20px;
+            background: #ede9fe;
+            color: #1e1b2e;
+            text-align: center;
+        }
+
+        .hobbies h2 {
+            font-size: 2.2em;
+            color: #7c3aed;
+            margin-bottom: 40px;
+        }
+
+        .hobbie {
+            margin-bottom: 50px;
+        }
+
+        .hobbie img {
+            width: 320px;
+            border-radius: 12px;
+            border: 4px solid #38bdf8;
+            margin-bottom: 15px;
+        }
+
+        .hobbie p {
+            max-width: 750px;
+            margin: auto;
+            font-size: 1.15em;
+        }
+
+        /* Criptografía */
+        .criptografia {
+            background: linear-gradient(180deg, #312e81, #1e1b2e);
+            padding: 50px 25px;
+        }
+
+        .criptografia h2 {
+            text-align: center;
+            color: #38bdf8;
+            font-size: 2.3em;
+            margin-bottom: 30px;
+        }
+
+        .criptografia h3 {
+            color: #a5b4fc;
+        }
+
+        .criptografia p {
+            max-width: 850px;
+            margin: 0 auto 25px;
+            line-height: 1.7;
+            text-align: justify;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 18px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="perfil">
+        <img src="VFP.jpg" alt="Foto de perfil">
+        <h2>Vanesa Flores Paredes</h2>
+        <div class="botones">
+            <a href="Currículum_Vitae.pdf" download>Descargar CV</a>
+            <a href="clave_publica.pem" download>Mi llave pública</a>
+        </div>
+    </div>
+
+    <div class="info">
+        <h3>Formación Académica</h3>
+        <p><strong>Preparatoria:</strong> Escuela Nacional Preparatoria No. 9 "Pedro de Alba"</p>
+        <p><strong>Universidad:</strong> Facultad de Ingeniería, UNAM (Ingeniería en Computación)</p>
+
+        <h3>Contacto</h3>
+        <p>📧 vanesafps2456@gmail.com</p>
+
+        <h3>Redes Sociales</h3>
+        <div class="botones">
+            <a href="https://www.facebook.com/vanesa.flores.1245" target="_blank">Facebook</a>
+        </div>
+    </div>
+</div>
+
+<div class="hobbies">
+    <h2>Hobbies</h2>
+
+    <div class="hobbie">
+        <img src="fotografia.jpg" alt="Fotografía digital">
+        <p>La fotografía digital me permite capturar momentos y perspectivas únicas del mundo que me rodea, combinando creatividad, técnica y sensibilidad visual.</p>
+    </div>
+
+    <div class="hobbie">
+        <img src="lectura.jpg" alt="Lectura científica">
+        <p>Disfruto la lectura de libros y artículos sobre ciencia, tecnología y pensamiento crítico, ya que fortalecen mi análisis lógico y curiosidad intelectual.</p>
+    </div>
+
+    <div class="hobbie">
+        <img src="programacion.jpg" alt="Desarrollo de software">
+        <p>El desarrollo de software es un hobby que refuerza mis habilidades en programación, resolución de problemas y creación de soluciones tecnológicas funcionales.</p>
+    </div>
+</div>
+
+<div class="criptografia">
+    <h2>Criptografía y Seguridad de la Información</h2>
+
+    <h3>¿Qué es la Criptografía?</h3>
+    <p>
+        La <strong>criptografía</strong> es la disciplina encargada de proteger la información mediante técnicas matemáticas y algorítmicas que garantizan la
+        confidencialidad, integridad, autenticación y no repudio de los datos. Su aplicación es fundamental en sistemas modernos como banca electrónica,
+        comunicaciones seguras y almacenamiento de información sensible.
+    </p>
+
+    <h3>Criptografía de Clave Simétrica y Asimétrica</h3>
+    <p>
+        La criptografía simétrica utiliza una misma clave para cifrar y descifrar la información, lo que la hace eficiente pero requiere un canal seguro
+        para el intercambio de claves. Por otro lado, la criptografía asimétrica emplea un par de claves: una pública y una privada, permitiendo resolver
+        el problema del intercambio seguro de claves.
+    </p>
+
+    <h3>Importancia del Algoritmo RSA</h3>
+    <p>
+        <strong>RSA</strong> es uno de los algoritmos de criptografía asimétrica más utilizados en la actualidad. Su seguridad se basa en la dificultad
+        computacional de factorizar números grandes. RSA es ampliamente empleado en la generación de firmas digitales, cifrado de claves y protocolos
+        de seguridad como TLS, garantizando autenticidad e integridad en la comunicación.
+    </p>
+
+    <h3>Firmas Digitales y su Aplicación</h3>
+    <p>
+        Las <strong>firmas digitales</strong> permiten verificar la autenticidad de un mensaje y asegurar que no ha sido alterado durante su transmisión.
+        Estas se generan aplicando una función hash al mensaje y cifrando el resultado con la clave privada del emisor. La verificación se realiza usando
+        la clave pública correspondiente, lo que proporciona confianza y no repudio.
+    </p>
+</div>
+
+
+<footer>
+    © 2025 Vanesa Flores Paredes — Todos los derechos reservados.
+</footer>
+
+</body>
+</html>
+
+
+
